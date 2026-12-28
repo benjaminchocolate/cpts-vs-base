@@ -93,17 +93,17 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1798439298,
-        "narHash": "sha256-g6m9SjD78qf+YyA8jZqZmLr++JpN4cRx1wEuGBYAZlw=",
-        "ref": "refs/heads/main",
-        "rev": "f9194090e62e367eaa2c51972f13c12fbfbf2567",
-        "revCount": 4,
-        "type": "git",
-        "url": "ssh://git@github.com/benjaminchocolate/nix-base"
+        "lastModified": 1798447778,
+        "narHash": "sha256-y584quNpZHQOLrync7KM2NqnRHF9xNXFQ5iqUHxm3Hg=",
+        "owner": "benjaminchocolate",
+        "repo": "nix-base",
+        "rev": "2ce5b9af60e5290d97139b51a21532f29dbea95b",
+        "type": "github"
       },
       "original": {
-        "type": "git",
-        "url": "ssh://git@github.com/benjaminchocolate/nix-base"
+        "owner": "benjaminchocolate",
+        "repo": "nix-base",
+        "type": "github"
       }
     },
     "nixpkgs": {

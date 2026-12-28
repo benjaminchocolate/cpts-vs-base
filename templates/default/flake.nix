@@ -8,8 +8,7 @@
       inputs.nixpkgs-lib.follows = "nixpkgs";
     };
     cpts-vs-base = {
-      # Over SSH because the repo is private; if it goes public, use github:benjaminchocolate/cpts-vs-base
-      url = "git+ssh://git@github.com/benjaminchocolate/cpts-vs-base";
+      url = "github:benjaminchocolate/cpts-vs-base";
       inputs = {
         nixpkgs.follows = "nixpkgs";
         flake-parts.follows = "flake-parts";
