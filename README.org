@@ -1,0 +1,17 @@
+#+TITLE: cpts-vs-base
+
+A base for my CptS projects that are graded in Visual Studio. I work on a Mac with Nix, and premake5 generates the solution that opens on Windows. It builds on [[https://github.com/benjaminchocolate/nix-base][nix-base]], which has the C++ tools, formatter and git hooks.
+
+* New project
+#+begin_src sh
+nix flake init -t "git+ssh://git@github.com/benjaminchocolate/cpts-vs-base"
+#+end_src
+
+Rename the workspace in =premake5.lua=, run =direnv allow=, then:
+
+- =just run= builds and runs the app
+- =just test= builds and runs the tests
+- =just gen-vs= writes the Visual Studio solution to =vs/=
+
+* Libraries
+Visual Studio can't see libraries from Nix, so =gen-vs= copies the ones listed under =perSystem.cpts-vs-base.vendor= into =vendor/=. The options are in =modules/vs.nix=.

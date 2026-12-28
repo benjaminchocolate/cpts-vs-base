@@ -1,0 +1,25 @@
+default:
+    @just --list
+
+_make config *targets:
+    premake5 gmake
+    make -C build config={{ config }} -j {{ targets }}
+
+build: (_make "debug")
+
+run: (_make "debug" "app")
+    ./bin/Debug/app
+
+test: (_make "debug" "tests")
+    ./bin/Debug/tests
+
+release: (_make "release")
+
+fmt:
+    treefmt
+
+gen-vs:
+    gen-vs
+
+clean:
+    rm -rf bin obj build vs vendor
