@@ -4,7 +4,7 @@ A base for my CptS projects that are graded in Visual Studio. I work on a Mac wi
 
 * New project
 #+begin_src sh
-nix flake init -t "git+ssh://git@github.com/benjaminchocolate/cpts-vs-base"
+nix flake init -t github:benjaminchocolate/cpts-vs-base
 #+end_src
 
 Rename the workspace in =premake5.lua=, run =direnv allow=, then:
